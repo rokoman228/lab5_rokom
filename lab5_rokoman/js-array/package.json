@@ -1,0 +1,26 @@
+{
+  "name": "js-array",
+  "version": "1.0.0",
+  "description": "## Завдання",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dmytro693/js-array.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Dmytro693/js-array/issues"
+  },
+  "homepage": "https://github.com/Dmytro693/js-array#readme"
+}
